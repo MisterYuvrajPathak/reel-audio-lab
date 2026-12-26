@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reel Audio Lab, free reels audio checker, loudness and silence detector</title>
+<meta name="description" content="Free browser tool to check reel audio loudness, silence gaps, voice and music balance and phone speaker clarity before posting. No upload, no sign-up.">
+<link rel="stylesheet" href="css/styles.css"></head><body><main class="wrap">
+<section class="hero"><span class="pill">Free, local first, no upload</span><h1>Reel Audio Lab</h1>
+<p class="sub">Your reel can look perfect and still die on sound. Drop the audio file here and check loudness, silence gaps and voice clarity before you post. The file never leaves your browser.</p>
+<button id="demo">Try the demo in 10 seconds</button><button class="ghost" onclick="document.getElementById('file').click()">Check my audio file</button>
+<input id="file" type="file" accept="audio/*,video/*" hidden></section>
+<div class="grid"><section class="card"><h2>Result</h2><div class="score" id="score">--</div><div id="stats"></div><canvas id="wave" width="900" height="240"></canvas></section>
+<section class="card"><h2>Fix checklist</h2><ul id="fixes"><li>Run the demo or drop a file.</li></ul>
+<h3>Voice vs music balance</h3><label>Voice level dB</label><input id="voice" type="number" value="-12"><label>Music level dB</label><input id="music" type="number" value="-24">
+<button id="balance">Check balance</button><p id="verdict"></p><button class="ghost" id="copy">Copy checklist</button></section></div>
+<p class="sub">Fork this repo, tune it for podcasters, gamers or teachers, and share your version in Discussions.</p>
+</main><script src="js/core.js"></script><script src="js/app.js"></script></body></html>

@@ -1,0 +1,23 @@
+{
+  "presets": [
+    {
+      "name": "Talking reel, voice first",
+      "targetLoudness": -14,
+      "voiceDb": -12,
+      "musicDb": -24,
+      "note": "Share your own preset in Discussions"
+    },
+    {
+      "name": "Music heavy edit",
+      "targetLoudness": -13,
+      "voiceDb": -14,
+      "musicDb": -20
+    },
+    {
+      "name": "Podcast clip",
+      "targetLoudness": -16,
+      "voiceDb": -16,
+      "musicDb": -30
+    }
+  ]
+}
